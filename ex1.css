@@ -1,0 +1,39 @@
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: azure;
+}
+.header{
+    display: flex;
+}
+.active{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(14, 14, 227);
+    color: aliceblue;
+}
+.active .center-active{
+    display: flex;
+    list-style-type: none;
+    font-size: 20px;
+}
+.active .center-active li{
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    text-align: center;
+}
+.paragraph{
+    margin-left: 30px;
+    font-size: 18px;
+}
+.head{
+    text-align: center;
+    font-size: 30px;
+}
+.final{
+    text-align: center;
+    background-color: blue;
+    justify-content: space-around;
+    display: flex;
+    font-size: 20px;
+}
